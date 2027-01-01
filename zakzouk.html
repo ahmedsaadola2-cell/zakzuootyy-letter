@@ -185,11 +185,12 @@
    ALL COPY LIVES HERE - edit these strings only.
 ------------------------------------------------------------------ */
 const LINES = {
-  to      : 'To zakzuootyy',                             // small line above the envelope
+  to      : 'To zakzuootyy<br>From: Khaled Elalfy',                             // small line above the envelope
   opening : 'I wrote you a letter I could never send',    // stage 1 - closed envelope
   letter  : '<span>I tried to tell you</span><span>how I see you</span>',  // stage 3 - the paper (two lines)
   touch   : 'Touch the heart',                            // stage 4 - heart
   final   : 'This is how I see you, zakzuootyy',          // stage 7 - rose
+  sign    : 'From: Khaled Elalfy',                          // signature under the final line
   hint    : 'Tap or swipe',                               // first-screen instruction
   again   : 'Start over'
 };
@@ -764,7 +765,7 @@ function go(n){
     nextAt = now + 2300;
   }
   else if (n === 6){
-    cap(LINES.final);
+    cap(LINES.final, LINES.sign);
     restartEl.classList.add('on');
   }
 }
